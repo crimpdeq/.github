@@ -26,7 +26,7 @@ Meet [Crimpdeq](https://crimpdeq.com/), a portable digital force sensor designed
     - 0.05 kg between 0 and 99 kg
     - 0.1 kg between 100 and 150 kg
 - Operating temperature: 0–40 °C
-- Dimensions: 97 × 77 × 31 mm
+- Dimensions: 87 × 50.5 × 26.3 mm
 - Uses the [Tindeq Progressor API](https://tindeq.com/progressor_api/)
 
 ## [Book](https://book.crimpdeq.com)
