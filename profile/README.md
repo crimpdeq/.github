@@ -5,6 +5,8 @@ Meet [Crimpdeq](https://crimpdeq.com/), a portable digital force sensor designed
 > [!NOTE]
 > If you're interested in reproducing this project or giving it a try, please, reach out! If you want a Crimpdeq but don't have the materials or skills to build your own, we can discuss other options. You can contact me via email (sergio.gasquez@gmail.com) or [Twitter](https://x.com/Sergio_Gasquez).
 
+[![Watch the Crimpdeq video](https://raw.githubusercontent.com/crimpdeq/crimpdeq-promo/main/thumbnail.jpg)](https://crimpdeq.com/#video)
+
 ## Specs
 
 - Rechargeable battery with USB‑C charging, also while switched off
@@ -33,7 +35,7 @@ The book includes everything you need to build and use your own Crimpdeq. It cov
 
 ## [App](https://app.crimpdeq.com)
 
-The Crimpdeq App lets you connect to, test, and calibrate your Crimpdeq. It is not intended for training. For training sessions, use the Tindeq Progressor or Frez apps.
+The Crimpdeq App shows your force live, guides warm-ups and workouts, tracks benchmarks for each hand, and keeps your training history on your device. It also calibrates your Crimpdeq. You can train with the Tindeq Progressor and Frez apps too.
 
 See the [Calibration section in the Book](https://book.crimpdeq.com/calibration). The app is available on Windows, macOS, Linux, Android, and the web.
 
@@ -50,10 +52,11 @@ A 3D-printable platform that turns Crimpdeq into an isometric finger dynamometer
 - [crimpdeq-firmware](https://github.com/crimpdeq/crimpdeq-firmware): Rust firmware
 - [crimpdeq-pcb](https://github.com/crimpdeq/crimpdeq-pcb): KiCad PCB design
 - [crimpdeq-case](https://github.com/crimpdeq/crimpdeq-case): OpenSCAD 3D-printable case
-- [crimpdeq-app](https://github.com/crimpdeq/crimpdeq-app): Flutter app for testing and calibration
+- [crimpdeq-app](https://github.com/crimpdeq/crimpdeq-app): Flutter app for training, measurements and calibration
 - [crimpdeq-book](https://github.com/crimpdeq/crimpdeq-book): Crimpdeq book
 - [crimpdeq-platform](https://github.com/crimpdeq/crimpdeq-platform): OpenSCAD finger dynamometer platform
 - [crimpdeq-grips](https://github.com/crimpdeq/crimpdeq-grips): OpenSCAD finger training grips
+- [crimpdeq-promo](https://github.com/crimpdeq/crimpdeq-promo): Promo video and its source
 
 > [!IMPORTANT]
 > The PCB, firmware and case are only compatible within the same major version; for example, `crimpdeq-pcb@v3.x` pairs with `crimpdeq-firmware@v3.x` and `crimpdeq-case@v3.x`.
