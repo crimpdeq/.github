@@ -50,7 +50,7 @@ A 3D-printable platform that turns Crimpdeq into an isometric finger dynamometer
 ## Repositories
 
 - [crimpdeq-firmware](https://github.com/crimpdeq/crimpdeq-firmware): Rust firmware
-- [crimpdeq-pcb](https://github.com/crimpdeq/crimpdeq-pcb): KiCad PCB design
+- [crimpdeq-pcb](https://github.com/crimpdeq/crimpdeq-pcb): tscircuit PCB design
 - [crimpdeq-case](https://github.com/crimpdeq/crimpdeq-case): OpenSCAD 3D-printable case
 - [crimpdeq-app](https://github.com/crimpdeq/crimpdeq-app): Flutter app for training, measurements and calibration
 - [crimpdeq-book](https://github.com/crimpdeq/crimpdeq-book): Crimpdeq book
