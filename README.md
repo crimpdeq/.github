@@ -6,10 +6,12 @@
 
 The [PCB](https://github.com/crimpdeq/crimpdeq-pcb/blob/main/LICENSE) and
 [case](https://github.com/crimpdeq/crimpdeq-case/blob/main/LICENSE) have separate
-hardware licenses. Check the terms for each revision you use. Section 3 of
-the Crimpdeq Non-Commercial Hardware License 1.0 allows paid fabrication
-for non-commercial personal, educational or research builds. Under that
-license, sales require prior written permission.
+hardware licenses. Before placing an order, check the license shipped with
+each revision. Fabricators need prior written permission unless that license
+expressly allows the service. Check the terms separately before selling parts
+or assembled devices.
+
+The following policy applies to versions released under these terms.
 
 | Material | Terms |
 | --- | --- |

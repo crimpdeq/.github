@@ -65,12 +65,12 @@ A 3D-printable platform that turns Crimpdeq into an isometric finger dynamometer
 
 The [PCB](https://github.com/crimpdeq/crimpdeq-pcb/blob/main/LICENSE) and
 [case](https://github.com/crimpdeq/crimpdeq-case/blob/main/LICENSE) have separate
-hardware licenses. Check the terms for each revision you use. Section 3 of
-the Crimpdeq Non-Commercial Hardware License 1.0 allows paid fabrication
-for non-commercial personal, educational or research builds. Under that
-license, sales require prior written permission.
+hardware licenses. Before placing an order, check the license shipped with
+each revision. Fabricators need prior written permission unless that license
+expressly allows the service. Check the terms separately before selling parts
+or assembled devices.
 
-The app and firmware are open source under MIT or Apache-2.0. Original
-documentation and media use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The app and firmware are open source under MIT or Apache-2.0. This
+profile uses [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 See the [license overview](https://github.com/crimpdeq/.github#licenses) for
 accessories, exceptions and earlier releases.
