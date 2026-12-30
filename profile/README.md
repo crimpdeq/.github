@@ -15,8 +15,8 @@ Meet [Crimpdeq](https://crimpdeq.com/), a portable digital force sensor designed
 - ADS1220 24-bit load-cell ADC
 - Communicates via Bluetooth Low Energy (BLE)
 - Open-source firmware written in Rust
-- Open-source PCB design
-- Open-source 3D-printable case design
+- Source-available PCB design
+- Source-available 3D-printable case design
 - Automatic sleep when inactive
 - Compatible with Tindeq Progressor app ([Android](https://play.google.com/store/apps/details?id=com.progressor&hl=es_419) | [iOS](https://apps.apple.com/es/app/tindeq-progressor/id1380412428))
 - Compatible with Frez app (formerly ClimbHarder) ([Android](https://play.google.com/store/apps/details?id=com.holdtight.climbharder&pcampaignid=web_share) | [iOS](https://apps.apple.com/us/app/climbharder-no-hang-training/id6730120024))
@@ -60,3 +60,16 @@ A 3D-printable platform that turns Crimpdeq into an isometric finger dynamometer
 
 > [!IMPORTANT]
 > The PCB, firmware and case are only compatible within the same major version; for example, `crimpdeq-pcb@v3.x` pairs with `crimpdeq-firmware@v3.x` and `crimpdeq-case@v3.x`.
+
+## Building and sharing
+
+The [PCB](https://github.com/crimpdeq/crimpdeq-pcb/blob/main/LICENSE) and
+[case](https://github.com/crimpdeq/crimpdeq-case/blob/main/LICENSE) have separate
+hardware licenses. You can build your own for non-commercial personal use,
+teaching or research, including through a paid fabrication service. Selling
+boards, cases, kits or devices requires prior written permission.
+
+The app and firmware are open source under MIT or Apache-2.0. Original
+documentation and media use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+See the [license overview](https://github.com/crimpdeq/.github#licenses) for
+accessories, exceptions and earlier releases.
